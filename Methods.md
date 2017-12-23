@@ -11,7 +11,7 @@
 * zip
 
 ## Function:
-
+* compose
 * binary
 * unary
 * curry
